@@ -85,3 +85,19 @@ dan ditampilkan pada halaman respons.
 Saya juga mempelajari validasi tipe data,
 penggunaan trim(), serta htmlspecialchars()
 untuk mengamankan output dari kode HTML.
+
+## Praktikum Minggu 12
+
+### Hasil Pengujian
+- W12-01: Pengiriman data normal berhasil.
+- W12-02: Nama kosong atau spasi ditolak.
+- W12-03: Email tidak valid ditolak.
+- W12-04: Pesan kosong atau spasi ditolak.
+- W12-05: Pengujian batas panjang nama.
+- W12-06: Pesan 500 karakter diterima dan 501 karakter ditolak.
+- W12-07: Email 120 karakter diterima dan 121 karakter ditolak.
+- W12-08: Tag HTML ditampilkan sebagai teks biasa.
+- W12-09: Akses langsung ke proses.php ditolak.
+
+### Catatan
+Pada praktikum minggu 12, saya mempelajari validasi data menggunakan PHP, pengujian batas panjang input, serta pengamanan output menggunakan htmlspecialchars(). Saya juga menguji akses langsung ke proses.php dan mengembalikan atribut validasi form seperti semula.
