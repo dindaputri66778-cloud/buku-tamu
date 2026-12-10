@@ -66,3 +66,22 @@ dengan baik dan ekstensi mbstring tersedia.
 Halaman proses.php sudah dapat dibuka,
 tetapi belum membaca data yang dikirimkan
 oleh form.
+
+
+## Praktikum Minggu 11
+
+### Hasil Pengujian
+- W11-05: Nama, email, dan pesan berhasil ditampilkan.
+- W11-06: Output HTML ditampilkan sebagai teks biasa menggunakan htmlspecialchars().
+- W11-07: Pesan beberapa baris berhasil ditampilkan.
+- W11-08: Akses langsung proses.php ditolak dengan pesan Gunakan form untuk mengirim data.
+
+### Catatan
+Pada praktikum minggu 11, saya mempelajari
+pengolahan data form menggunakan metode POST.
+Data nama, email, dan pesan berhasil diterima
+dan ditampilkan pada halaman respons.
+
+Saya juga mempelajari validasi tipe data,
+penggunaan trim(), serta htmlspecialchars()
+untuk mengamankan output dari kode HTML.
