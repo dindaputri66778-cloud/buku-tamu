@@ -1,0 +1,59 @@
+# Buku Tamu Kampus
+
+## Deskripsi
+Buku Tamu Kampus merupakan aplikasi web sederhana
+yang digunakan untuk menerima isian dari pengunjung
+berupa nama, email, dan pesan.
+
+## Tujuan
+Mempelajari pembuatan form HTML dan memahami
+proses pengiriman data dari browser ke server.
+
+## Teknologi
+- HTML
+- CSS
+- PHP (tahap selanjutnya)
+- XAMPP
+
+## Cara Menjalankan
+1. Aktifkan Apache melalui XAMPP.
+2. Simpan folder proyek di dalam htdocs.
+3. Buka browser.
+4. Akses http://localhost/buku-tamu/index.php.
+
+## Hasil Pengujian Minggu 9
+- W9-01: Validasi nama wajib diisi — Berhasil.
+- W9-02: Validasi format email — Berhasil.
+- W9-03: Fungsi label — Berhasil.
+- W9-04: Navigasi keyboard Tab — Berhasil.
+- W9-05: Tampilan responsif 360 px — Berhasil.
+
+## Catatan
+Pada tahap minggu 9, data belum diproses oleh PHP
+dan belum disimpan secara permanen.
+
+
+## Praktikum Minggu 10
+
+### Hasil Pengujian
+- W10-01: Jumlah pesan 1, Form siap.
+- W10-02: Jumlah pesan 3, Form siap.
+- W10-03: Jumlah pesan 3, Form ditutup.
+
+### Pemeriksaan Server
+- Halaman latihan.php berhasil dibuka.
+- Halaman proses.php berhasil dibuka.
+- Versi PHP: 8.2.12.
+- mbstring: tersedia.
+
+### Catatan Praktikum
+Pada minggu 10, saya mempelajari penggunaan
+variabel, echo, dan percabangan if pada PHP.
+Saya juga membuat halaman penerima proses.php
+dan melakukan pemeriksaan lingkungan server.
+
+Hasil pengujian menunjukkan PHP berjalan
+dengan baik dan ekstensi mbstring tersedia.
+Halaman proses.php sudah dapat dibuka,
+tetapi belum membaca data yang dikirimkan
+oleh form.
