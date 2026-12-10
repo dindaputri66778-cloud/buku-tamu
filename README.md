@@ -36,15 +36,24 @@ dan belum disimpan secara permanen.
 ## Praktikum Minggu 10
 
 ### Hasil Pengujian
-- W10-01: Jumlah pesan 1, Form siap.
-- W10-02: Jumlah pesan 3, Form siap.
-- W10-03: Jumlah pesan 3, Form ditutup.
+- W10-01: Latihan PHP menampilkan jumlah pesan 1 dan status Form siap.
+- W10-02: Jumlah pesan berhasil diubah menjadi 3 dan status Form siap.
+- W10-03: Status form berubah menjadi Form ditutup.
 
 ### Pemeriksaan Server
 - Halaman latihan.php berhasil dibuka.
 - Halaman proses.php berhasil dibuka.
 - Versi PHP: 8.2.12.
 - mbstring: tersedia.
+
+### Checkpoint Git
+- Seluruh 6 file berhasil ditambahkan.
+- Commit berhasil dibuat.
+- Branch: master.
+- Status Git: working tree clean.
+
+### Catatan
+Pada praktikum minggu 10, PHP berhasil dijalankan dan halaman penerima berhasil dibuka. Namun, data dari form belum ditampilkan pada halaman penerima.
 
 ### Catatan Praktikum
 Pada minggu 10, saya mempelajari penggunaan
