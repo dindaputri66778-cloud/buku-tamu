@@ -20,6 +20,14 @@ proses pengiriman data dari browser ke server.
 2. Simpan folder proyek di dalam htdocs.
 3. Buka browser.
 4. Akses http://localhost/buku-tamu/index.php.
+   
+## Struktur File
+- index.php: halaman form buku tamu.
+- proses.php: memproses dan memvalidasi data yang dikirim.
+- style.css: mengatur tampilan halaman.
+- latihan.php: file latihan PHP.
+- cek-lingkungan.php: memeriksa lingkungan server.
+- README.md: dokumentasi proyek.
 
 ## Hasil Pengujian Minggu 9
 - W9-01: Validasi nama wajib diisi — Berhasil.
@@ -101,3 +109,8 @@ untuk mengamankan output dari kode HTML.
 
 ### Catatan
 Pada praktikum minggu 12, saya mempelajari validasi data menggunakan PHP, pengujian batas panjang input, serta pengamanan output menggunakan htmlspecialchars(). Saya juga menguji akses langsung ke proses.php dan mengembalikan atribut validasi form seperti semula.
+
+## Batasan Aplikasi
+- Data hanya ditampilkan dan tidak disimpan secara permanen.
+- Aplikasi belum menggunakan database.
+- Aplikasi belum memiliki fitur pengiriman email.
