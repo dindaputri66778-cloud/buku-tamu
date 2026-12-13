@@ -12,7 +12,7 @@ proses pengiriman data dari browser ke server.
 ## Teknologi
 - HTML
 - CSS
-- PHP (tahap selanjutnya)
+- PHP 8.2.12
 - XAMPP
 
 ## Cara Menjalankan
